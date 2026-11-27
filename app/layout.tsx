@@ -1,11 +1,11 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 
-import { CartProvider } from "./context/CartContext";
-
 export const metadata: Metadata = {
-  title: "Genius Medical",
-  description: "Medical Equipment Store",
+  title: "Genius Medical | Medical Equipment & Healthcare Supplies",
+  description:
+    "Genius Medical provides medical equipment and healthcare supplies in Saudi Arabia.",
 };
 
 export default function RootLayout({
@@ -15,11 +15,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
-        <CartProvider>
-          {children}
-        </CartProvider>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

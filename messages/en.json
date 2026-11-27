@@ -1,3 +1,4 @@
+
 {
   "navigation": {
     "home": "Home",
@@ -30,17 +31,37 @@
     "disposable": "Disposable Medical Supplies",
     "equipment": "Medical Equipment & Furniture",
     "respiratory": "Respiratory & Oxygen Equipment",
-    "emergency": "Emergency & Ambulance Equipment"
+    "emergency": "Emergency & Ambulance Equipment",
+    "description": "We supply a selection of medical equipment, disposable supplies, respiratory products, and emergency equipment for hospitals, clinics, healthcare professionals, organizations, schools, sports clubs, home care, and rehabilitation.",
+    "availabilityNote": "This is a selection of the products we can source. Contact us for availability, specifications, or items not shown on this page.",
+    "disposableTitle": "Disposable Medical Supplies",
+    "disposableDescription": "Everyday medical consumables and protective supplies for healthcare environments.",
+    "equipmentTitle": "Medical Equipment & Furniture",
+    "equipmentDescription": "Equipment and furniture for hospitals, clinics, rehabilitation centers, and patient care.",
+    "respiratoryTitle": "Respiratory & Oxygen Equipment",
+    "respiratoryDescription": "Oxygen therapy, respiratory support devices, and related supplies.",
+    "emergencyTitle": "Emergency & Ambulance Equipment",
+    "emergencyDescription": "Selected emergency response, patient transport, and ambulance supplies.",
+    "ctaTitle": "Looking for Something Specific?",
+    "ctaDescription": "Medical supplies cover a wide range of products. Contact our team to discuss your requirements, request product information, or ask about items not listed here.",
+    "ctaButton": "Contact Our Team"
   },
   "about": {
     "title": "About Genius Medical"
   },
   "contact": {
     "title": "Contact Genius Medical",
+    "description": "Get in touch with our team for medical equipment, healthcare supplies, product information, and enquiries.",
+    "information": "Contact Information",
     "phone": "Phone",
     "email": "Email",
     "whatsapp": "WhatsApp",
     "address": "Address",
-    "businessHours": "Business Hours"
+    "businessHours": "Business Hours",
+    "needEquipment": "Looking for Medical Equipment?",
+    "ctaDescription": "Contact our team for assistance with product information, availability, and enquiries.",
+    "whatsappButton": "Contact Us on WhatsApp",
+    "emailButton": "Send Us an Email",
+    "callButton": "Call Us"
   }
 }

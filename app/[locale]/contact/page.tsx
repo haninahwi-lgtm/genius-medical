@@ -1,32 +1,46 @@
-import Link from "next/link";
-import Header from "../components/Header";
 
-export default function ContactPage() {
+import Link from "next/link";
+import Header from "../../components/Header";
+import { getLocale, getTranslations } from "next-intl/server";
+
+export default async function ContactPage() {
+  const locale = await getLocale();
+  const t = await getTranslations();
+
+  const isArabic = locale === "ar";
+
+  const homeLink = isArabic ? "/ar" : "/";
+  const productsLink = isArabic ? "/ar/products" : "/products";
+
   return (
     <>
       <Header />
 
-      <main className="min-h-screen bg-gray-100 pt-48 pb-16 px-6">
+      <main
+        dir={isArabic ? "rtl" : "ltr"}
+        className="min-h-screen bg-gray-100 pt-48 pb-16 px-6"
+      >
         <div className="max-w-6xl mx-auto">
 
           {/* Back to Home */}
           <div className="mb-8">
             <Link
-              href="/"
+              href={homeLink}
               className="text-purple-700 font-semibold hover:text-purple-900 transition"
             >
-              ← Back to Home
+              {isArabic ? "→ " : "← "}
+              {t("common.backToHome")}
             </Link>
           </div>
 
           {/* Page Heading */}
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-5xl font-bold text-purple-700">
-              Contact Genius Medical
+              {t("contact.title")}
             </h1>
 
             <p className="mt-4 text-lg text-gray-600">
-              We are here to help with your medical equipment needs.
+              {t("contact.description")}
             </p>
           </div>
 
@@ -36,7 +50,7 @@ export default function ContactPage() {
             {/* Contact Information */}
             <div className="bg-white rounded-2xl shadow-lg p-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">
-                Contact Information
+                {t("contact.information")}
               </h2>
 
               <div className="space-y-6">
@@ -44,12 +58,12 @@ export default function ContactPage() {
                 {/* Phone */}
                 <div>
                   <h3 className="font-semibold text-purple-700">
-                    Phone
+                    {t("contact.phone")}
                   </h3>
-
                   <a
                     href="tel:+966138423946"
-                    className="text-gray-700 hover:text-purple-700"
+                    dir="ltr"
+                    className="inline-block text-gray-700 hover:text-purple-700"
                   >
                     +966 13 842 3946
                   </a>
@@ -58,12 +72,12 @@ export default function ContactPage() {
                 {/* Email */}
                 <div>
                   <h3 className="font-semibold text-purple-700">
-                    Email
+                    {t("contact.email")}
                   </h3>
-
                   <a
                     href="mailto:info@genius.com.sa"
-                    className="text-gray-700 hover:text-purple-700"
+                    dir="ltr"
+                    className="inline-block text-gray-700 hover:text-purple-700"
                   >
                     info@genius.com.sa
                   </a>
@@ -72,14 +86,14 @@ export default function ContactPage() {
                 {/* WhatsApp */}
                 <div>
                   <h3 className="font-semibold text-purple-700">
-                    WhatsApp
+                    {t("contact.whatsapp")}
                   </h3>
-
                   <a
                     href="https://wa.me/966544592923"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-gray-700 hover:text-purple-700"
+                    dir="ltr"
+                    className="inline-block text-gray-700 hover:text-purple-700"
                   >
                     +966 54 459 2923
                   </a>
@@ -88,28 +102,48 @@ export default function ContactPage() {
                 {/* Address */}
                 <div>
                   <h3 className="font-semibold text-purple-700">
-                    Address
+                    {t("contact.address")}
                   </h3>
-
                   <p className="text-gray-700">
-                    Al Badiyah, 28th Street
-                    <br />
-                    Dammam 32243
-                    <br />
-                    Saudi Arabia
+                    {isArabic ? (
+                      <>
+                        حي البادية، شارع 28
+                        <br />
+                        الدمام 32243
+                        <br />
+                        المملكة العربية السعودية
+                      </>
+                    ) : (
+                      <>
+                        Al Badiyah, 28th Street
+                        <br />
+                        Dammam 32243
+                        <br />
+                        Saudi Arabia
+                      </>
+                    )}
                   </p>
                 </div>
 
                 {/* Business Hours */}
                 <div>
                   <h3 className="font-semibold text-purple-700">
-                    Business Hours
+                    {t("contact.businessHours")}
                   </h3>
-
                   <p className="text-gray-700">
-                    Saturday – Thursday: 9:00 AM – 10:30 PM
-                    <br />
-                    Friday: 4:00 PM – 10:00 PM
+                    {isArabic ? (
+                      <>
+                        السبت – الخميس: 9:00 صباحاً – 10:30 مساءً
+                        <br />
+                        الجمعة: 4:00 مساءً – 10:00 مساءً
+                      </>
+                    ) : (
+                      <>
+                        Saturday – Thursday: 9:00 AM – 10:30 PM
+                        <br />
+                        Friday: 4:00 PM – 10:00 PM
+                      </>
+                    )}
                   </p>
                 </div>
 
@@ -120,12 +154,11 @@ export default function ContactPage() {
             <div className="bg-white rounded-2xl shadow-lg p-8 flex flex-col justify-center">
 
               <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                Need Medical Equipment?
+                {t("contact.needEquipment")}
               </h2>
 
               <p className="text-gray-600 mb-8">
-                Contact our team for product information, pricing,
-                availability, and quote requests.
+                {t("contact.ctaDescription")}
               </p>
 
               <div className="flex flex-col gap-4">
@@ -137,7 +170,7 @@ export default function ContactPage() {
                   rel="noopener noreferrer"
                   className="text-center bg-purple-700 hover:bg-purple-800 text-white font-semibold py-4 px-6 rounded-xl transition"
                 >
-                  Contact Us on WhatsApp
+                  {t("contact.whatsappButton")}
                 </a>
 
                 {/* Email */}
@@ -145,7 +178,7 @@ export default function ContactPage() {
                   href="mailto:info@genius.com.sa"
                   className="text-center border-2 border-purple-700 text-purple-700 hover:bg-purple-700 hover:text-white font-semibold py-4 px-6 rounded-xl transition"
                 >
-                  Email Us
+                  {t("contact.emailButton")}
                 </a>
 
                 {/* Phone */}
@@ -153,15 +186,13 @@ export default function ContactPage() {
                   href="tel:+966138423946"
                   className="text-center border-2 border-purple-700 text-purple-700 hover:bg-purple-700 hover:text-white font-semibold py-4 px-6 rounded-xl transition"
                 >
-                  Call Us
+                  {t("contact.callButton")}
                 </a>
 
               </div>
-
             </div>
 
           </div>
-
         </div>
       </main>
     </>

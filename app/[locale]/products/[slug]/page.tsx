@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import Header from "../../components/Header";
-import { products } from "../../data/products";
+import Header from "../../../components/Header";
+import { products } from "../../../data/products";
 
 type Props = {
   params: Promise<{
