@@ -1,0 +1,46 @@
+{
+  "navigation": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact",
+    "getInTouch": "Get in Touch",
+    "language": "العربية"
+  },
+  "common": {
+    "viewDetails": "View Details",
+    "contactUs": "Contact Us",
+    "backToHome": "Back to Home",
+    "backToProducts": "Back to Products",
+    "requestQuote": "Request a Quote",
+    "underDevelopment": "Website Under Development — Some features are still being completed. Thank you for your patience."
+  },
+  "home": {
+    "heroTitle": "Medical & Equipment Supplies You Can Trust",
+    "heroDescription": "Premium medical equipment and healthcare supplies for hospitals, clinics, schools, sports clubs, home healthcare, rehabilitation centers, and other organizations.",
+    "exploreProducts": "Explore Products",
+    "whoWeServe": "Who We Serve",
+    "ourProducts": "Our Products",
+    "whyChooseUs": "Why Choose Genius Medical?",
+    "lookingForEquipment": "Looking for Medical Equipment or Healthcare Supplies?"
+  },
+  "products": {
+    "title": "Medical Equipment & Healthcare Supplies",
+    "whatWeSupply": "What We Supply",
+    "disposable": "Disposable Medical Supplies",
+    "equipment": "Medical Equipment & Furniture",
+    "respiratory": "Respiratory & Oxygen Equipment",
+    "emergency": "Emergency & Ambulance Equipment"
+  },
+  "about": {
+    "title": "About Genius Medical"
+  },
+  "contact": {
+    "title": "Contact Genius Medical",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "address": "Address",
+    "businessHours": "Business Hours"
+  }
+}
